@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: novruzovlar-app
+    env: python
+    buildCommand: echo ok
+    startCommand: python app.py
+    plan: free
